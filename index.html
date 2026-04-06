@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition Timing for Weight Loss</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            padding: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+
+        thead {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        th {
+            padding: 16px 12px;
+            text-align: left;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid #e5e7eb;
+            transition: background-color 0.2s ease;
+        }
+
+        tbody tr:hover {
+            background-color: #f9fafb;
+        }
+
+        tbody tr:last-child {
+            border-bottom: none;
+        }
+
+        td {
+            padding: 16px 12px;
+            color: #374151;
+        }
+
+        .nutrient-cell {
+            font-weight: 600;
+            color: #667eea;
+            font-size: 1.05rem;
+        }
+
+        .when-cell {
+            color: #059669;
+            font-weight: 500;
+        }
+
+        .avoid-cell {
+            color: #dc2626;
+            font-weight: 500;
+        }
+
+        .tip-cell {
+            font-style: italic;
+            color: #6b7280;
+        }
+
+        .why-cell {
+            line-height: 1.6;
+            max-width: 350px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            table {
+                font-size: 0.85rem;
+            }
+
+            th, td {
+                padding: 12px 8px;
+            }
+
+            .why-cell {
+                max-width: 250px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 10px;
+            }
+
+            header {
+                padding: 30px 20px;
+            }
+
+            .table-wrapper {
+                padding: 15px;
+            }
+
+            table {
+                font-size: 0.8rem;
+            }
+
+            th, td {
+                padding: 10px 6px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .subtitle {
+                font-size: 0.9rem;
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+
+        .legend {
+            padding: 20px 30px;
+            background: #f9fafb;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        .legend h3 {
+            color: #374151;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .legend p {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🥗 Nutrition Timing for Weight Loss</h1>
+            <p class="subtitle">When to eat what — backed by science</p>
+        </header>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>When to Eat</th>
+                        <th>Best Time</th>
+                        <th>Avoid</th>
+                        <th>Quick Tip</th>
+                        <th>Why It Works</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="nutrient-cell">Protein</td>
+                        <td class="when-cell">Every 3–4 hrs</td>
+                        <td>Breakfast + post-workout</td>
+                        <td class="avoid-cell">Skipping meals</td>
+                        <td class="tip-cell">20–40g per meal</td>
+                        <td class="why-cell">Keeps you full, preserves muscle so metabolism stays up while losing weight</td>
+                    </tr>
+                    <tr>
+                        <td class="nutrient-cell">Carbs</td>
+                        <td class="when-cell">Morning & around workouts</td>
+                        <td>Lunch, pre-workout</td>
+                        <td class="avoid-cell">Late night</td>
+                        <td class="tip-cell">Front-load your day</td>
+                        <td class="why-cell">Insulin sensitivity is highest early in the day — your body burns carbs instead of storing them</td>
+                    </tr>
+                    <tr>
+                        <td class="nutrient-cell">Fats</td>
+                        <td class="when-cell">Any meal</td>
+                        <td>Lunch & dinner</td>
+                        <td class="avoid-cell">Right before exercise</td>
+                        <td class="tip-cell">Slows digestion = fuller longer</td>
+                        <td class="why-cell">Fat slows how fast food leaves your stomach, extending fullness and reducing overeating</td>
+                    </tr>
+                    <tr>
+                        <td class="nutrient-cell">Fiber</td>
+                        <td class="when-cell">Start of every meal</td>
+                        <td>Before carbs</td>
+                        <td class="avoid-cell">Skipping veggies</td>
+                        <td class="tip-cell">25–35g/day goal</td>
+                        <td class="why-cell">Forms a gel that slows sugar absorption, flattens blood sugar spikes, and physically fills your stomach</td>
+                    </tr>
+                    <tr>
+                        <td class="nutrient-cell">Juice</td>
+                        <td class="when-cell">Rarely</td>
+                        <td>4oz with a meal, morning</td>
+                        <td class="avoid-cell">Empty stomach, large amounts</td>
+                        <td class="tip-cell">Spikes sugar fast</td>
+                        <td class="why-cell">No fiber = sugar hits bloodstream instantly, causing a spike-crash cycle that drives more hunger</td>
+                    </tr>
+                    <tr>
+                        <td class="nutrient-cell">Dessert</td>
+                        <td class="when-cell">After a meal</td>
+                        <td>After lunch</td>
+                        <td class="avoid-cell">Empty stomach, after 9pm</td>
+                        <td class="tip-cell">Small + slow + dark chocolate</td>
+                        <td class="why-cell">Meal fiber/protein cushions the sugar hit; late-night eating blunts overnight fat burning</td>
+                    </tr>
+                    <tr>
+                        <td class="nutrient-cell">Meals (general)</td>
+                        <td class="when-cell">Within 1–2 hrs of waking</td>
+                        <td>Big lunch, light dinner</td>
+                        <td class="avoid-cell">Eating 2–3 hrs before bed</td>
+                        <td class="tip-cell">16:8 fasting works well</td>
+                        <td class="why-cell">Eating early aligns with your circadian rhythm; late eating raises insulin when your body wants to burn fat</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="legend">
+            <h3>How to Use This Guide</h3>
+            <p>Nutrition timing optimizes your body's natural rhythms. Eat protein consistently to preserve muscle, front-load carbs when insulin sensitivity is highest, and avoid late-night eating to maximize fat burning overnight. Small tweaks in timing can amplify your weight loss results.</p>
+        </div>
+
+        <footer>
+            <p>Built for sustainable weight loss • Science-backed timing strategies</p>
+        </footer>
+    </div>
+</body>
+</html>
